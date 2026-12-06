@@ -1,6 +1,6 @@
 import Image from "next/image";
 import styles from "./Hero.module.css";
-import photo from "@/assets/swetha.png";
+import photo from "@/assets/swetha.jpg";
 import logo from "@/assets/stavoz/logo.svg";
 import Typing from "./Typing";
 import Clock from "./Clock";

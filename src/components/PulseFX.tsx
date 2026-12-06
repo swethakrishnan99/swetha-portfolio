@@ -1,10 +1,10 @@
 import Image from "next/image";
 import { pulsefx } from "@/data/pulsefx";
 import styles from "./PulseFX.module.css";
-import home from "@/assets/pulsefx/partner-home.png";
-import login from "@/assets/pulsefx/login.png";
-import referrals from "@/assets/pulsefx/referrals.png";
-import client from "@/assets/pulsefx/client-dashboard.png";
+import home from "@/assets/pulsefx/partner-home.jpg";
+import login from "@/assets/pulsefx/login.jpg";
+import referrals from "@/assets/pulsefx/referrals.jpg";
+import client from "@/assets/pulsefx/client-dashboard.jpg";
 
 export default function PulseFX() {
   return (

@@ -7,6 +7,7 @@ const body = Inter({ subsets: ["latin"], variable: "--font-body" });
 const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono" });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://swetha-portfolio.swethapt333.workers.dev"),
   title: "Swetha · Portfolio",
   description:
     "Front-end and full-stack developer and project coordinator in Toronto. Builder of Stavoz.",
