@@ -1,0 +1,17 @@
+.section { padding-block: 96px 24px; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+.card {
+  padding: 24px;
+  border-radius: 16px;
+  background: var(--card);
+  border: 1px solid var(--line);
+}
+.title { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+.text { color: var(--muted); line-height: 1.6; }
+@media (max-width: 860px) {
+  .grid { grid-template-columns: 1fr; }
+}
