@@ -1,8 +1,8 @@
 /* The stage the logo and cards sit on */
 .stage {
   position: relative;
-  width: 380px;
-  height: 340px;
+  width: 400px;
+  height: 500px;
   display: grid;
   place-items: center;
 }
@@ -17,14 +17,33 @@
   animation: breathe 6s ease-in-out infinite;
 }
 
-/* the logo bobs up and down slowly */
-.float { animation: float 6s ease-in-out 1.6s infinite; }
+/* the phone bobs up and down slowly */
+.float { position: relative; animation: float 6s ease-in-out 1.6s infinite; }
 
+/* phone frame around the real screenshot */
+.phone {
+  width: 220px;
+  padding: 8px;
+  border-radius: 36px;
+  background: #0f1e3d;
+  box-shadow: 0 30px 70px rgba(15, 30, 61, 0.3), 0 0 0 1px var(--line2);
+}
+.phone img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 28px;
+}
+
+/* the logo badge sits on the phone's lower left corner */
 .mark {
-  width: 190px;
-  height: 190px;
-  border-radius: 40px;
-  box-shadow: 0 24px 60px rgba(15, 30, 61, 0.28), 0 0 0 1px var(--line2);
+  position: absolute;
+  left: -66px;
+  bottom: 40px;
+  width: 92px;
+  height: 92px;
+  border-radius: 22px;
+  box-shadow: 0 16px 40px rgba(15, 30, 61, 0.3), 0 0 0 1px var(--line2);
 }
 
 .box {
@@ -64,9 +83,9 @@
   opacity: 0;
   animation: fadeIn 0.6s ease forwards, drift 7s ease-in-out infinite;
 }
-.c1 { top: 22px; left: 0; animation-delay: 1.4s, 2s; }
-.c2 { bottom: 46px; right: 0; color: var(--coral); animation-delay: 1.6s, 2.6s; }
-.c3 { bottom: 8px; left: 34px; animation-delay: 1.8s, 3.2s; }
+.c1 { top: 56px; left: 0; animation-delay: 1.4s, 2s; }
+.c2 { top: 230px; right: 0; color: var(--coral); animation-delay: 1.6s, 2.6s; }
+.c3 { bottom: 24px; right: 30px; animation-delay: 1.8s, 3.2s; }
 
 .dot {
   width: 8px;

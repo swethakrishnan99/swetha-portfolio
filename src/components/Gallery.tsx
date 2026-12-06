@@ -10,7 +10,7 @@ const imageSize = { wide: styles.imgWide, phone: styles.imgPhone, small: styles.
 export default function Gallery() {
   return (
     <section id="archive" className={`wrap ${styles.section}`}>
-      <SectionHeading num="01" title="Inside Stavoz" intro="Real screens from the live app. Hover a card to tilt it." />
+      <SectionHeading num="01" title="Inside Stavoz" intro="Real screens from the live app." />
       <div className={styles.grid}>
         {gallery.map((shot) => (
           <TiltCard key={shot.title} className={`${styles.tile} ${tileSize[shot.size]}`}>

@@ -21,3 +21,27 @@
   color: var(--coral);
 }
 .title { font-size: clamp(48px, 7vw, 80px); font-weight: 800; line-height: 1; }
+
+/* buttons under the intro */
+.links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.primary,
+.secondary { font-weight: 600; font-size: 15px; padding: 14px 22px; border-radius: 12px; }
+.primary { background: var(--coral); color: var(--coral-ink); }
+.secondary { border: 1px solid var(--line2); }
+
+/* the numbers row: big number on top, label underneath */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  justify-content: start;
+  gap: 16px 40px;
+  margin: 36px 0 0;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+.stats div { display: flex; flex-direction: column-reverse; }
+.stats dd { margin: 0; font-size: 32px; font-weight: 800; line-height: 1.1; }
+.stats dt { margin-top: 4px; font-size: 13px; color: var(--muted); }
+@media (max-width: 560px) {
+  .stats { grid-template-columns: repeat(2, auto); }
+}

@@ -7,6 +7,7 @@ import Timeline from "@/components/Timeline";
 import Footer from "@/components/Footer";
 import Reveal from "@/components/Reveal";
 import StavozMark from "@/components/StavozMark";
+import Learned from "@/components/Learned";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
@@ -31,12 +32,28 @@ export default function StavozCaseStudy() {
               Shopify, Square and QuickBooks, and Ask Stavoz, its AI assistant, answers
               questions about their own stock.
             </p>
+
+            {/* links, so recruiters can try it without going back */}
+            <div className={styles.links}>
+              <a href="https://demo.stavoz.app" target="_blank" rel="noopener" className={styles.primary}>Try the demo ↗</a>
+              <a href="https://stavoz.app" target="_blank" rel="noopener" className={styles.secondary}>Visit stavoz.app ↗</a>
+              <a href="https://github.com/swethakrishnan99/stavoz" target="_blank" rel="noopener" className={styles.secondary}>GitHub</a>
+            </div>
+
+            {/* numbers from the Stavoz repo */}
+            <dl className={styles.stats}>
+              <div><dt>Pull requests</dt><dd>65+</dd></div>
+              <div><dt>Test files</dt><dd>60+</dd></div>
+              <div><dt>Security rules</dt><dd>14</dd></div>
+              <div><dt>Integrations</dt><dd>3</dd></div>
+            </dl>
           </div>
           <StavozMark />
         </header>
         <Reveal><Gallery /></Reveal>
         <Reveal><Engineering /></Reveal>
         <Reveal><Timeline /></Reveal>
+        <Reveal><Learned /></Reveal>
       </main>
       <Footer />
     </>
