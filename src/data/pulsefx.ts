@@ -9,7 +9,7 @@ export const pulsefx = {
     "Referrals table with search and filters",
   ],
 summary:
-    "I built the front end of both portals in React 19 from stakeholder requirements. A teammate built the Supabase back end.",stats: [
+    "I built the front end of both portals in React 19 from stakeholder requirements and delivered them in November 2026. A teammate built the Supabase back end.",stats: [
     { value: "50+", label: "React components" },
     { value: "38", label: "automated tests" },
     { value: "2", label: "portals built" },

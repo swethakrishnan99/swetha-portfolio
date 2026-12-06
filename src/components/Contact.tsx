@@ -21,6 +21,9 @@ export default function Contact() {
         <a className={styles.secondary} href="https://github.com/swethakrishnan99" target="_blank" rel="noopener">
           GitHub
         </a>
+        <a className={styles.secondary} href="/Swetha_Krishnan_Resume.pdf" download>
+          Download résumé ↓
+        </a>
       </div>
     </section>
   );

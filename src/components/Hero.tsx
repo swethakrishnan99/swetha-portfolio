@@ -24,6 +24,8 @@ export default function Hero() {
         <div className={styles.cta}>
           <a href="#roles" className={styles.primary}>What I bring →</a>
           <a href="#contact" className={styles.secondary}>Get in touch</a>
+          {/* my résumé PDF lives in /public, so it's served at the site's root */}
+          <a href="/Swetha_Krishnan_Resume.pdf" download className={styles.secondary}>Download résumé ↓</a>
         </div>
                 <div className={styles.status}>
           <span>LOC <b>Toronto, ON</b></span>

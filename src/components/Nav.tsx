@@ -13,7 +13,7 @@ export default function Nav() {
     <header className={styles.header}>
       <div className={`wrap ${styles.nav}`}>
         <a href="/" className={styles.brand}>
-          <span className={styles.logo}>S</span>swetha.dev
+          <span className={styles.logo}>S</span>swetha
         </a>
         <nav className={styles.links}>
           {links.map((link) => (
