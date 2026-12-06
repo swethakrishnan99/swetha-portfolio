@@ -25,7 +25,9 @@ export default function StavozCaseStudy() {
           <p className={styles.lead}>
             I've counted stock on a retail floor and managed parts inventory at Best Buy.
             Small businesses do the same work with spreadsheets and guesswork. Stavoz gives
-            them one place to track stock, scan barcodes and reorder on time.
+            them one place to track stock, scan barcodes and reorder on time. It syncs with
+            Shopify, Square and QuickBooks, and Ask Stavoz, its AI assistant, answers
+            questions about their own stock.
           </p>
         </header>
         <Reveal><Gallery /></Reveal>
