@@ -1,0 +1,44 @@
+.section { padding-block: 120px 100px; text-align: center; }
+.label {
+  font-family: var(--f-mono);
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+.label b { color: var(--coral); font-weight: 500; }
+.title {
+  margin-top: 18px;
+    font-size: clamp(40px, 6vw, 72px);
+  font-weight: 800;
+  line-height: 0.98;
+}
+.title span { color: var(--coral); }
+.text { max-width: 520px; margin: 22px auto 34px; color: var(--muted); font-size: 18px; }
+.cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.primary,
+.secondary { font-weight: 600; font-size: 15px; padding: 14px 22px; border-radius: 12px; }
+.primary { background: var(--coral); color: var(--coral-ink); }
+.secondary { border: 1px solid var(--line2); }
+.email {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 24px;
+  padding: 6px 6px 6px 18px;
+  border: 1px solid var(--line2);
+  border-radius: 999px;
+  font-family: var(--f-mono);
+  font-size: 15px;
+}
+.email a:hover { color: var(--coral); }
+.copy {
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--coral-soft);
+  color: var(--coral);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}

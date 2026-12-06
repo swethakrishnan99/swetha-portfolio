@@ -1,0 +1,60 @@
+.section { padding-block: 96px 24px; }
+.steps {
+  position: relative;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+/* the vertical line */
+.steps::before {
+  content: "";
+  position: absolute;
+  left: 131px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: var(--line2);
+}
+.steps li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 40px;
+  padding-block: 16px;
+}
+/* the dot on each step */
+.steps li::before {
+  content: "";
+  position: absolute;
+  left: 126px;
+  top: 24px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 2px solid var(--coral);
+}
+.now::before {
+  background: var(--coral) !important;
+  box-shadow: 0 0 0 6px var(--coral-soft);
+}
+.next::before {
+  border-style: dashed !important;
+  border-color: var(--dim) !important;
+}
+.when {
+  padding-top: 4px;
+  text-align: right;
+  font-family: var(--f-mono);
+  font-size: 13px;
+  color: var(--dim);
+}
+.title { margin: 0 0 4px; font-size: 20px; }
+.text { margin: 0; max-width: 640px; color: var(--muted); font-size: 15px; }
+
+@media (max-width: 560px) {
+  .steps::before { left: 6px; }
+  .steps li { grid-template-columns: 1fr; gap: 4px; padding-left: 30px; }
+  .steps li::before { left: 1px; }
+  .when { text-align: left; }
+}

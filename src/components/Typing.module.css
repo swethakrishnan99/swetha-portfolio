@@ -1,0 +1,18 @@
+.line {
+  display: block;
+  min-height: 1.6em;
+  font-family: var(--f-mono);
+  font-size: clamp(15px, 1.7vw, 19px);
+  color: var(--muted);
+}
+.text { color: var(--fg); }
+.caret {
+  display: inline-block;
+  width: 0.55em;
+  height: 1.1em;
+  margin-left: 2px;
+  vertical-align: -0.18em;
+  background: var(--coral);
+  animation: blink 1s steps(1) infinite;
+}
+@keyframes blink { 50% { opacity: 0; } }

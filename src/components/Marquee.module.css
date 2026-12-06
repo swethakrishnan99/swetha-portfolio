@@ -1,0 +1,19 @@
+.marquee {
+  overflow: hidden;
+  padding-block: 18px;
+  border-block: 1px solid var(--line);
+  background: var(--bg2);
+}
+.track {
+  display: flex;
+  gap: 44px;
+  width: max-content;
+  font-family: var(--f-display);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--muted);
+  animation: slide 32s linear infinite;
+}
+.track span { display: flex; align-items: center; gap: 44px; white-space: nowrap; }
+.track span::after { content: "✦"; color: var(--coral); font-size: 14px; }
+@keyframes slide { to { transform: translateX(-50%); } }

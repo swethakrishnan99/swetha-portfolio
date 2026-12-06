@@ -1,0 +1,48 @@
+.section { padding-block: 120px 0; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 48px 56px;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line2);
+}
+.card:hover { border-top-color: var(--coral); }
+.title { font-size: 22px; line-height: 1.2; }
+.name {
+  font-family: var(--f-mono);
+  font-size: 13px;
+  color: var(--coral);
+}
+.points {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 15px;
+}
+.points li { display: flex; gap: 10px; }
+.points li::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  margin-top: 9px;
+  border-radius: 50%;
+  background: var(--coral);
+  flex: none;
+}
+.proof {
+  margin-top: auto;
+  font-weight: 600;
+  font-size: 14px;
+}
+.proof:hover { color: var(--coral); }
+@media (max-width: 760px) {
+  .grid { grid-template-columns: 1fr; }
+}

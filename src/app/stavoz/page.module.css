@@ -1,0 +1,13 @@
+.intro { padding-block: 64px 8px; }
+.lead { margin-top: 20px; max-width: 680px; font-size: 19px; line-height: 1.6; color: var(--muted); }
+.back { font-size: 14px; color: var(--muted); }
+.back:hover { color: var(--coral); }
+.label {
+  margin: 40px 0 8px;
+  font-family: var(--f-mono);
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--coral);
+}
+.title { font-size: clamp(48px, 7vw, 80px); font-weight: 800; line-height: 1; }

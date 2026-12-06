@@ -1,0 +1,29 @@
+.head {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 10px 26px;
+  align-items: end;
+  margin-bottom: 44px;
+}
+.num {
+  font-family: var(--f-mono);
+  font-size: 14px;
+  color: var(--coral);
+  padding-bottom: 12px;
+}
+.title {
+  font-size: clamp(30px, 4vw, 44px);
+  font-weight: 700;
+  line-height: 1.1;
+}
+.intro {
+  grid-column: 2;
+  margin: 6px 0 0;
+  color: var(--muted);
+  max-width: 620px;
+}
+@media (max-width: 560px) {
+  .head { grid-template-columns: 1fr; }
+  .intro { grid-column: 1; }
+  .num { padding: 0; }
+}

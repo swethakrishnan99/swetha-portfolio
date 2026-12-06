@@ -1,0 +1,23 @@
+.toggle {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line2);
+  border-radius: 12px;
+  background: transparent;
+  color: var(--fg);
+  cursor: pointer;
+}
+.toggle svg { width: 18px; height: 18px; }
+
+/* dark theme: show the sun (click for light) */
+.moon { display: none; }
+
+/* light theme: show the moon (click for dark) */
+:global(:root[data-theme="light"]) .sun { display: none; }
+:global(:root[data-theme="light"]) .moon { display: block; }
+@media (prefers-color-scheme: light) {
+  :global(:root:not([data-theme="dark"])) .sun { display: none; }
+  :global(:root:not([data-theme="dark"])) .moon { display: block; }
+}
