@@ -1,4 +1,14 @@
-.intro { padding-block: 64px 8px; }
+/* text on the left, the animated logo on the right */
+.intro {
+  padding-block: 64px 8px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 48px;
+}
+@media (max-width: 900px) {
+  .intro { grid-template-columns: 1fr; }
+}
 .lead { margin-top: 20px; max-width: 680px; font-size: 19px; line-height: 1.6; color: var(--muted); }
 .back { font-size: 14px; color: var(--muted); }
 .back:hover { color: var(--coral); }
