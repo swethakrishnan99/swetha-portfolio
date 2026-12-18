@@ -11,7 +11,7 @@ export const roles: Role[] = [
     title: "Clear, responsive interfaces",
     points: [
       "50+ React 19 components for PulseFX's client and partner portals",
-      "2+ years of React, TypeScript and Redux at Growth Cx",
+      "2.5+ years of React, TypeScript and Redux at Growth Cx",
     ],
     proof: { href: "/stavoz#archive", label: "See the screens" },
   },

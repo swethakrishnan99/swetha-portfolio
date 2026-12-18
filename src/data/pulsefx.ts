@@ -1,5 +1,5 @@
 export const pulsefx = {
-  label: "Client project · MBA capstone · Sep – Nov 2026",
+  label: "Client project · MBA capstone · Sep – Dec 2026",
   title: "PulseFX client & partner portals",
     demo: "https://swethakrishnan99.github.io/pulseFx/",
     gallery: [
