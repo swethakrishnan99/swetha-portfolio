@@ -22,8 +22,13 @@ export const engineering: Decision[] = [
   },
   {
     code: "worker/assistant.ts",
-    title: "An AI assistant that stays private",
-    text: "Ask Stavoz answers questions like \"what should I reorder this week?\" with Cloudflare Workers AI. It sees a summary of the stock, never customer names, and the database enforces a daily question limit per plan.",
+    title: "An AI agent that stays private",
+    text: "Ask Stavoz answers questions like \"what should I reorder this week?\" with Cloudflare Workers AI. When a question needs it, the model calls a tool: it forecasts the weeks ahead or drafts purchase orders, then explains what it found. It sees a summary of the stock, never customer names, and the database enforces a daily question limit per plan.",
+  },
+  {
+    code: "Durable Objects + WebSockets",
+    title: "Live support chat",
+    text: "Shops chat with support in real time over WebSockets, with read ticks, typing and an unread count. One Cloudflare Durable Object holds the conversations, Web Push and email follow up on unread messages, and support works from its own app with its own login.",
   },
   {
     code: "inventorySetQuantities",
