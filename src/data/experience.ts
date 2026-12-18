@@ -16,7 +16,7 @@ export const experience: Job[] = [
     text: "Built and launched an inventory app for small businesses, from roadmap to live beta.", },
   {
     kind: "work",
-    when: "Sep — Nov 2026",
+    when: "Sep — Dec 2026",
     role: "Front-End Developer Intern (MBA Capstone)",
     org: "PulseFX",
     where: "Toronto",
@@ -24,7 +24,7 @@ export const experience: Job[] = [
   {
     kind: "work",
     when: "May 2025 — now",
-    role: "Supervisor",
+    role: "Supervisor (from Jul 2026) & Sales Associate",
     org: "FreshCo (Sobeys)",
     where: "Toronto",
     text: "Lead a team of 5 on shift: scheduling, training and customer escalations. Promoted after 14 months.",},
@@ -37,14 +37,14 @@ export const experience: Job[] = [
     text: "Kept parts inventory accurate in Oracle and Clarify SMART and filled requests across teams.",},
   {
     kind: "work",
-    when: "Feb 2021 — May 2023",
+    when: "Jan 2021 — Aug 2023",
     role: "Front-End Developer",
     org: "Growth Cx",
     where: "Kochi, India",
     text: "Built React and TypeScript web apps with Firebase, Stripe and ApexCharts, plus client WordPress sites." ,},
   {
     kind: "education",
-    when: "Graduating Dec 2026",
+    when: "Dec 2026",
     role: "MBA, Information Systems Management",
     org: "International Business University",
     where: "Toronto",
